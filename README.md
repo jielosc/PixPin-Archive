@@ -17,8 +17,6 @@
 
 > 更多历史版本请访问 [Releases 页面](https://github.com/jielosc/PixPin-Archive/releases)。
 
-> [!TIP]
-> **个人推荐版本：v2.1.8**
 
 > [!IMPORTANT]
 > **注意**：下载历史版本后，请务必在软件设置中**关闭自动更新**，否则软件会自动升级到最新版本。
